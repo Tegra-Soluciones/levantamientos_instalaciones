@@ -1,0 +1,218 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-03-30 00:00:00",
+ "doctype": "DocType",
+ "document_type": "Document",
+ "engine": "InnoDB",
+ "field_order": [
+  "datos_generales",
+  "cliente",
+  "nombre_del_sitio",
+  "direccion",
+  "url_maps",
+  "control_del_documento",
+  "estado",
+  "tecnico",
+  "fecha",
+  "hora_de_inicio",
+  "hora_de_fin",
+  "relacionados_section",
+  "cotizacion",
+  "proyecto",
+  "orden_de_venta",
+  "seccion_ai",
+  "tipo_de_servicio",
+  "resumen_de_requerimientos",
+  "notas_del_tecnico",
+  "condiciones_del_sitio",
+  "horas_estimadas_de_trabajo",
+  "items_detectados_section",
+  "items_detectados",
+  "evidencias_section",
+  "evidencias",
+  "seccion_oculta",
+  "raw_input_text"
+ ],
+ "fields": [
+  {
+   "fieldname": "datos_generales",
+   "fieldtype": "Section Break",
+   "label": "Datos Generales"
+  },
+  {
+   "fieldname": "cliente",
+   "fieldtype": "Link",
+   "label": "Cliente",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nombre_del_sitio",
+   "fieldtype": "Data",
+   "label": "Nombre del sitio",
+   "reqd": 1
+  },
+  {
+   "fieldname": "direccion",
+   "fieldtype": "Small Text",
+   "label": "Direccion",
+   "reqd": 1
+  },
+  {
+   "fieldname": "url_maps",
+   "fieldtype": "Data",
+   "label": "URL Maps"
+  },
+  {
+   "fieldname": "control_del_documento",
+   "fieldtype": "Section Break",
+   "label": "Control del documento"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "estado",
+   "fieldtype": "Select",
+   "label": "Estado",
+   "options": "Draft\nIn Progress\nCompleted\nQuoted\nApproved",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tecnico",
+   "fieldtype": "Link",
+   "label": "Tecnico",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "fecha",
+   "fieldtype": "Date",
+   "label": "Fecha",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hora_de_inicio",
+   "fieldtype": "Time",
+   "label": "Hora de inicio"
+  },
+  {
+   "fieldname": "hora_de_fin",
+   "fieldtype": "Time",
+   "label": "Hora de fin"
+  },
+  {
+   "fieldname": "relacionados_section",
+   "fieldtype": "Section Break",
+   "label": "Relacionados"
+  },
+  {
+   "fieldname": "cotizacion",
+   "fieldtype": "Link",
+   "label": "Cotizacion",
+   "options": "Quotation"
+  },
+  {
+   "fieldname": "proyecto",
+   "fieldtype": "Link",
+   "label": "Proyecto",
+   "options": "Project"
+  },
+  {
+   "fieldname": "orden_de_venta",
+   "fieldtype": "Link",
+   "label": "Orden de Venta",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "seccion_ai",
+   "fieldtype": "Section Break",
+   "label": "Seccion AI"
+  },
+  {
+   "fieldname": "tipo_de_servicio",
+   "fieldtype": "Data",
+   "label": "Tipo de servicio",
+   "reqd": 1
+  },
+  {
+   "fieldname": "resumen_de_requerimientos",
+   "fieldtype": "Small Text",
+   "label": "Resumen de requerimientos",
+   "reqd": 1
+  },
+  {
+   "fieldname": "notas_del_tecnico",
+   "fieldtype": "Small Text",
+   "label": "Notas del tecnico"
+  },
+  {
+   "fieldname": "condiciones_del_sitio",
+   "fieldtype": "Small Text",
+   "label": "Condiciones del sitio"
+  },
+  {
+   "fieldname": "horas_estimadas_de_trabajo",
+   "fieldtype": "Float",
+   "label": "Horas estimadas de trabajo"
+  },
+  {
+   "fieldname": "items_detectados_section",
+   "fieldtype": "Section Break",
+   "label": "Items detectados"
+  },
+  {
+   "fieldname": "items_detectados",
+   "fieldtype": "Table",
+   "label": "Items detectados",
+   "options": "Items Levantamiento",
+   "reqd": 1
+  },
+  {
+   "fieldname": "evidencias_section",
+   "fieldtype": "Section Break",
+   "label": "Evidencias"
+  },
+  {
+   "fieldname": "evidencias",
+   "fieldtype": "Table",
+   "label": "Evidencias",
+   "options": "Evidencia Levantamiento"
+  },
+  {
+   "fieldname": "seccion_oculta",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Seccion Oculta"
+  },
+  {
+   "fieldname": "raw_input_text",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "raw_input_text"
+  }
+ ],
+ "idx": 1,
+ "modified": "2026-03-30 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Levantamientos Instalaciones",
+ "name": "Levantamiento Inicial",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
